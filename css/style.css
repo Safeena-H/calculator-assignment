@@ -1,0 +1,140 @@
+/* Page background and default text color */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7efe7;
+  color: #333333;
+}
+
+/* Main calculator card styling */
+.calculator-card {
+  width: 100%;
+  max-width: 500px;
+  background-color: #fffdfb;
+  border: 1px solid #ead8c9;
+  border-radius: 20px;
+}
+
+/* Calculator heading */
+.calculator-card h1 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #444444;
+}
+
+/* Labels above input fields */
+.form-label {
+  color: #555555;
+  font-weight: 600;
+}
+
+/* Input field styling */
+.form-control {
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #d9c7b8;
+}
+
+/* Input field focus effect */
+.form-control:focus {
+  box-shadow: none;
+  border-color: #c8a98d;
+}
+
+/* Common button styling */
+.btn {
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Common custom button styling */
+.custom-btn {
+  border: none;
+  color: #333333;
+}
+
+/* Button hover effect */
+.custom-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Individual button colors */
+.add-btn {
+  background-color: #dbeafe;
+}
+
+.add-btn:hover {
+  background-color: #bfdbfe;
+}
+
+.sub-btn {
+  background-color: #fee2e2;
+}
+
+.sub-btn:hover {
+  background-color: #fecaca;
+}
+
+.mul-btn {
+  background-color: #fef3c7;
+}
+
+.mul-btn:hover {
+  background-color: #fde68a;
+}
+
+.div-btn {
+  background-color: #dcfce7;
+}
+
+.div-btn:hover {
+  background-color: #bbf7d0;
+}
+
+.square-btn {
+  background-color: #ede9fe;
+}
+
+.square-btn:hover {
+  background-color: #ddd6fe;
+}
+
+.cube-btn {
+  background-color: #fde2f3;
+}
+
+.cube-btn:hover {
+  background-color: #fbcfe8;
+}
+
+.clear-btn {
+  background-color: #e5e7eb;
+}
+
+.clear-btn:hover {
+  background-color: #d1d5db;
+}
+
+/* Result box styling */
+.result-box {
+  background-color: #fdf1e6;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+/* Result heading */
+.result-box h4 {
+  margin-bottom: 10px;
+  color: #444444;
+}
+
+/* Result text */
+#result {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+  color: #7a4e2d;
+}
